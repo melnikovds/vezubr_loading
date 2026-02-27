@@ -1,0 +1,5 @@
+﻿locust>=2.37.14
+faker>=35.0.0
+requests>=2.32.4
+russian_names>=0.1.2
+
